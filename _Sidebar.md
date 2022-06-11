@@ -1,1 +1,5 @@
 * [Home](https://github.com/Techno573/techno-backrooms-mod-1.18.2/wiki)
+* [Walkthrough](https://github.com/Techno573/techno-backrooms-mod-1.18.2/wiki/Walkthrough)
+* [Levels](https://github.com/Techno573/techno-backrooms-mod-1.18.2/wiki/Levels)
+* [Entities](https://github.com/Techno573/techno-backrooms-mod-1.18.2/wiki/Entities)
+* [Items](https://github.com/Techno573/techno-backrooms-mod-1.18.2/wiki/Items)
