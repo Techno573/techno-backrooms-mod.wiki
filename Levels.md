@@ -2,7 +2,7 @@
 
 * [Level 0 "The Lobby"](https://github.com/Techno573/techno-backrooms-mod-1.18.2/wiki/Level-0-%22The-Lobby%22)
 * [Level 1 "Habitable Zone"](https://github.com/Techno573/techno-backrooms-mod-1.18.2/wiki/Level-1-%22Habitable-Zone%22)
-* Level 2 "Pipe Dreams"
+* [Level 2 "Pipe Dreams"](https://github.com/Techno573/techno-backrooms-mod-1.18.2/wiki/Level-2-%22Pipe-Dreams%22)
 * Level 3 "Electrical Station"
 * Level 4 "Office Building"
 * Level 5 "The Hotel"
