@@ -6,4 +6,4 @@
 * [Level 3 "Electrical Station"](https://github.com/Techno573/techno-backrooms-mod-1.18.2/wiki/Level-3-%22Electrical-Station%22)
 * [Level 4 "Office Building"](https://github.com/Techno573/techno-backrooms-mod-1.18.2/wiki/Level-4-%22Office-Building%22)
 * [Level 5 "The Hotel"](https://github.com/Techno573/techno-backrooms-mod-1.18.2/wiki/Level-5-%22The-Hotel%22)
-* Level 6 "Lights Out"
+* [Level 6 "Lights Out"](https://github.com/Techno573/techno-backrooms-mod-1.18.2/wiki/Level-6-%22Lights-Out%22)
