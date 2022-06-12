@@ -4,4 +4,4 @@
 * [Dullers](https://github.com/Techno573/techno-backrooms-mod-1.18.2/wiki/Dullers)
 * [Hounds](https://github.com/Techno573/techno-backrooms-mod-1.18.2/wiki/Hounds)
 * [Smilers](https://github.com/Techno573/techno-backrooms-mod-1.18.2/wiki/Smilers)
-* Frowners
+* [Frowners](https://github.com/Techno573/techno-backrooms-mod-1.18.2/wiki/Frowners)
