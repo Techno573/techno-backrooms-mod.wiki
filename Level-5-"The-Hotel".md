@@ -19,3 +19,5 @@ The entities that are most commonly found in this Level are Hounds and Smilers.
 
 **Exits:**
 * No-clipping through a glitched wall in Level 5 will lead to Level 6
+
+![2022-06-12_17 26 28](https://user-images.githubusercontent.com/94171308/173252794-682e9f1f-852b-4b98-a800-aa1305816ff0.png)
